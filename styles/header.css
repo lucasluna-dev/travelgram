@@ -34,12 +34,6 @@ header .container{
     font-size: 30px;
 }
 
-#profile p {
-
-    font: var(--text-md);
-}
-
-
 #info {
 
     list-style: none;
